@@ -9,7 +9,8 @@ no npm dependencies (only `vscode` and Node built-ins). Engine `^1.85.0`.
 - **Never change `name` (`sales-grid`), `displayName` (`Sales Grid`) or `publisher` (`Kalaiarasan`)**
   in `package.json`. The extension is on the Marketplace as `kalaiarasan.sales-grid`.
 - **Do not bump `version`** unless the user asks; rebuild the existing vsix (currently 0.1.5).
-- No git repo here. Old `.vsix` files sit in the root; keep them.
+- Desktop folder copy may not be a git checkout (GitHub mirror: `kalaiarasan-ganesapuram/SalesGrid`). Old `.vsix` files sit in the root; keep them.
+- Desktop agent notes also live in OneDrive `Claude MD\Developer Console.md`.
 
 ## Build, test, install
 
